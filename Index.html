@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Febry Umar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #1e293b;
+        }
+
+        header {
+            background: #0f172a;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: white;
+        }
+
+        .logo span {
+            color: #facc15;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        .hero {
+            min-height: 80vh;
+            padding: 70px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            background: #0f172a;
+            color: white;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .hero h1 span,
+        .section h2 span {
+            color: #eab308;
+        }
+
+        .hero h2 {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            line-height: 1.8;
+            color: #cbd5e1;
+        }
+
+        .welcome {
+            color: #facc15 !important;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            background: #eab308;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        .profile-box {
+            width: 260px;
+            padding: 35px;
+            text-align: center;
+            border: 2px solid #eab308;
+            border-radius: 20px;
+            background: #1e293b;
+        }
+
+        .profile-icon {
+            font-size: 90px;
+            margin-bottom: 15px;
+        }
+
+        .profile-box p {
+            margin-top: 10px;
+        }
+
+        .section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .description {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.9;
+            color: #64748b;
+        }
+
+        .card {
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #00000010;
+            line-height: 2;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            border-bottom: 3px solid #eab308;
+            box-shadow: 0 5px 15px #00000010;
+        }
+
+        #contact {
+            background: #e2e8f0;
+        }
+
+        #contact p {
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                justify-content: center;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 50px 6%;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .profile-box {
+                width: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">My<span>Portfolio</span></h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">Tentang</a>
+            <a href="#education">Pendidikan</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#career">Karier</a>
+            <a href="#contact">Kontak</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="welcome">INFORMATION SYSTEMS STUDENT</p>
+
+        <h1>Halo, Saya <span>Febry Umar</span></h1>
+
+        <h2>Mahasiswa Sistem Informasi</h2>
+
+        <p>
+            Saya adalah mahasiswa semester 3 yang sedang
+            mendalami Digital Marketing, pengembangan
+            website, dan teknologi digital.
+
+            Saya memiliki semangat untuk terus belajar,
+            mengembangkan keterampilan, serta menciptakan
+            solusi digital yang bermanfaat.
+        </p>
+
+        <a href="#about" class="btn">Tentang Saya</a>
+    </div>
+
+    <div class="profile-box">
+        <div class="profile-icon">🎓</div>
+        <h3>Information Systems</h3>
+        <p>Semester 3</p>
+        <p>Digital Marketing Enthusiast</p>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>Tentang <span>Saya</span></h2>
+
+    <p class="description">
+        Saya merupakan mahasiswa semester 3 Program Studi
+        Sistem Informasi yang memiliki ketertarikan pada
+        teknologi informasi dan dunia pemasaran digital.
+
+        Saat ini saya sedang mendalami Digital Marketing,
+        khususnya strategi konten, media sosial,
+        pemasaran digital, dan affiliate marketing.
+
+        Saya percaya bahwa perpaduan antara teknologi
+        informasi dan strategi pemasaran dapat membantu
+        menciptakan peluang serta memberikan nilai
+        tambah bagi perkembangan bisnis di era digital.
+    </p>
+</section>
+
+<section class="section" id="education">
+    <h2>Riwayat <span>Pendidikan</span></h2>
+
+    <div class="card">
+        <h3>Universitas / Kampus Anda</h3>
+        <p>Program Studi: Sistem Informasi</p>
+        <p>Status: Mahasiswa Semester 3</p>
+    </div>
+</section>
+
+<section class="section" id="skills">
+    <h2>Keahlian <span>Saya</span></h2>
+
+    <div class="skills">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">Digital Marketing</div>
+        <div class="skill-card">Content Marketing</div>
+        <div class="skill-card">Social Media</div>
+        <div class="skill-card">Affiliate Marketing</div>
+        <div class="skill-card">Canva</div>
+        <div class="skill-card">Microsoft Office</div>
+    </div>
+</section>
+
+<section class="section" id="career">
+    <h2>Tujuan <span>Karier</span></h2>
+
+    <p class="description">
+        Saya memiliki tujuan untuk mengembangkan karier
+        di bidang Digital Marketing dan teknologi informasi.
+
+        Melalui proses belajar dan pengalaman praktis,
+        saya ingin meningkatkan kemampuan dalam mengelola
+        strategi pemasaran digital, membuat konten kreatif,
+        menganalisis data, serta memahami kebutuhan bisnis.
+
+        Saya terbuka terhadap peluang magang, kerja sama,
+        dan pengalaman profesional yang dapat membantu
+        mengembangkan kemampuan serta wawasan saya.
+    </p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Hubungi <span>Saya</span></h2>
+
+    <p>
+        Terima kasih telah mengunjungi website profil saya.
+        Silakan hubungi saya untuk komunikasi lebih lanjut.
+    </p>
+
+    <a href="mailto:emailanda@gmail.com" class="btn">
+        Kirim Email
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Febry Umar | Mahasiswa Sistem Informasi</p>
+</footer>
+
+</body>
+</html>
